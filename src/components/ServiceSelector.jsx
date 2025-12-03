@@ -23,14 +23,14 @@ export default function ServiceSelector() {
   };
 
   return (
-    <div className="grid grid-cols-1 bg-[#f9f8f7] text-[#5f433e] border p-4 rounded-xl gap-5 w-full min-h-4">
+    <div className="grid grid-cols-1 bg-background text-heading border p-4 rounded-xl gap-5 w-full min-h-4">
       {allServices.map((cat, i) => (
         <div key={i}>
           <div
             className="flex justify-between items-center cursor-pointer"
             onClick={() => setOpenIndex(openIndex === i ? null : i)}
           >
-            <span className="ps-1  font-medium">{cat.category}</span>
+            <span className="ps-1 font-semibold font-desc">{cat.category}</span>
             <ChevronDown
               size={20}
               className={`text-black transition-transform duration-300 ${
@@ -48,7 +48,7 @@ export default function ServiceSelector() {
               {cat.services.map((s) => (
                 <div
                   key={s.id}
-                  className={`p-3 text-[#6f5450] font-desc hover:bg-[#f9f8f7] hover:rounded-lg cursor-pointer ${
+                  className={`p-3 text-[#6f5450] font-desc hover:bg-background hover:rounded-lg cursor-pointer ${
                     cartItems.some((item) => item.id === s.id) ? "opacity-50  cursor-not-allowed" : ""
                   }`}
                   onClick={() => handleAddToCart(s)}

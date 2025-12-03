@@ -8,8 +8,8 @@ function Ourservies() {
          <div className="w-full px-3 md:px-0 min-h-screen flex justify-center items-center">
            <div className="w-full mt-8 md:rounded-se-[200px] mb-10 xl:w-3/4 lg:w-11/12 flex flex-col-reverse md:flex-row shadow-lg">
    
-             <div className="w-full bg-[#f8f2f2] md:w-7/12 p-10">
-               <span className="relative text-[#5f433e] underline underline-offset-8  font-bold text-4xl">About Us
+             <div className="w-full bg-bgback md:w-7/12 p-10">
+               <span className="relative text-heading underline underline-offset-8  font-bold text-4xl">About Us
                  <div className="absolute  -right-8 -top-1">
                    <svg
                      xmlns="http://www.w3.org/2000/svg"

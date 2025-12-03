@@ -11,7 +11,6 @@ function Hero({ title, bgImage }) {
       <div
         className="absolute inset-0"
         style={{
-          // filter: 'blur(2px)',
           backgroundColor: 'rgba(0,0,0,0.4)',
         }}
       />
@@ -21,6 +20,5 @@ function Hero({ title, bgImage }) {
     </div>
   );
 }
-
 
 export default Hero;

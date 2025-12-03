@@ -59,8 +59,8 @@ function Contact() {
             }}
           ></div>
 
-          <div className="w-full bg-[#f8f2f2] md:w-7/12 p-10">
-            <span className="relative text-[#5f433e] underline underline-offset-8 font-head text-4xl">Your Message
+          <div className="w-full bg-bgback md:w-7/12 p-10">
+            <span className="relative text-heading underline underline-offset-8 font-head text-4xl">Your Message
               <div className="absolute  -right-8 -top-1">
                 <svg
                   xmlns="http://www.w3.org/2000/svg"

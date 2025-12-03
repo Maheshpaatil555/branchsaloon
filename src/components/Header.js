@@ -16,7 +16,7 @@ function Header() {
         <>
             {/* Desktop Header */}
             <div className='h-[85px] hidden md:flex px-4 justify-between 
-                            fixed top-0 w-full bg-opacity-80 bg-[#f8f2f2] z-[999] shadow-md'>
+                            fixed top-0 w-full bg-opacity-80 bg-bgback z-[999] shadow-md'>
 
                 <img className='ps-8' src='./assist/Logos.png' alt='logo' />
 
@@ -32,24 +32,24 @@ function Header() {
                         <p className="cursor-pointer">Pages</p>
 
                         {openPages && (
-                            <div className="absolute font-thin z-50 -left-3 mt-1
-                                    bg-opacity-70 bg-blue-50 text-black shadow-lg 
+                            <div className="absolute font-desc z-50 -left-3 mt-1
+                                    bg-opacity-70 bg-white text-black shadow-lg 
                                     rounded-lg w-48 py-2">
 
                                 <NavLink to='/bookapoiment' onClick={closeDropdown}>
-                                    <p className="px-2 py-2 text-lg hover:bg-gray-200 hover:ps-3 transition-all duration-300">
+                                    <p className="pagedrop">
                                         Book Appointment
                                     </p>
                                 </NavLink>
 
                                 <NavLink to='/Gallery' onClick={closeDropdown}>
-                                    <p className="px-2 py-2 text-lg hover:bg-gray-200 hover:ps-3 transition-all duration-300">
+                                    <p className="pagedrop">
                                         Gallery
                                     </p>
                                 </NavLink>
 
                                 <NavLink to='/Review' onClick={closeDropdown}>
-                                    <p className="px-2 py-2 text-lg hover:bg-gray-200 hover:ps-3 transition-all duration-300">
+                                    <p className="pagedrop">
                                         Review
                                     </p>
                                 </NavLink>
@@ -64,9 +64,9 @@ function Header() {
             </div>
 
             {/* Mobile Header */}
-            <div className="flex md:hidden h-[70px] px-4 pr-5 justify-between items-center fixed top-0 w-full bg-[#f8f2f2]  z-[999] ">
+            <div className="flex md:hidden h-[70px] px-4 pr-5 justify-between items-center fixed top-0 w-full bg-bgback  z-[999] ">
                 <img className="h-16" src="./assist/Logos.png" alt="logo" />
-                <button className='text-[#5f433e]' onClick={toggleMobileMenu}>
+                <button className='text-heading' onClick={toggleMobileMenu}>
                     {isMobileMenuOpen ? <FaTimes size={24} /> : <FaBars size={24} />}
                 </button>
             </div>

@@ -23,7 +23,10 @@ html {
   @apply px-4 py-3  font-desc font-semibold  text-lg transition;
 
 }
+.pagedrop {
+  @apply px-2 py-2 text-lg  hover:ps-3 transition-all duration-300;
 
+}
 
 @keyframes slideIn {
   0% { opacity: 0; transform: translateY(20px); }

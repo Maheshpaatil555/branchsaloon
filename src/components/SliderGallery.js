@@ -32,7 +32,7 @@ function SliderGallery() {
   return (
     <div className="text-white relative">
       <div className="flex justify-between md:p-8 md:pb-3 md:ps-0 md:pr-0 p-4 pr-5 py-6 pb-1 items-center">
-        <h2 className="text-xl md:text-4xl font-head text-[#5f433e] ">GALLERY</h2>
+        <h2 className="text-xl md:text-4xl font-head text-heading ">GALLERY</h2>
         <NavLink to='./Gallery'>
           <p className="text-slate-950 text-base md:text-lg font-desc">view more</p>
         </NavLink>
