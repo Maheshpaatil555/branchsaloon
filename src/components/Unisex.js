@@ -2,7 +2,7 @@ import React from "react";
 
 function Unisex() {
   return (
-    <section className="w-full bg-background px-4 md:px-10 py-10 md:py-14">
+    <section className="w-full px-4 md:px-10 py-10 md:py-14">
       <div className="max-w-6xl mx-auto">
         {/* Top label */}
         <p className="text-[11px] md:text-xs uppercase tracking-[0.25em] text-[#b18a83] font-desc mb-2">
